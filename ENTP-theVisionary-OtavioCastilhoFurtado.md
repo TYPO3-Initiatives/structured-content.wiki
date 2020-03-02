@@ -1,0 +1,2 @@
+[[/images/ENTP-theVisionary-OtavioCastilhoFurtado.png|ENTP-theVisionary-OtavioCastilhoFurtado]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ENTP-theVisionary-OtavioCastilhoFurtado.png)
