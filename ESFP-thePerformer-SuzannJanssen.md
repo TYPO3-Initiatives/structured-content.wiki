@@ -1,0 +1,2 @@
+[[/images/ESFP-thePerformer-SuzannJanssen.png|ESFP-thePerformer-SuzannJanssen]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ESFP-thePerformer-SuzannJanssen.png)
