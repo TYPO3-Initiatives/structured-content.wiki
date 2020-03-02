@@ -1,0 +1,2 @@
+[[/images/ISFP-theComposer-LenaHoffman.png|ISFP-theComposer-LenaHoffman]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ISFP-theComposer-LenaHoffman.png)

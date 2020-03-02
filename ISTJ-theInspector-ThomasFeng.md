@@ -1,0 +1,2 @@
+[[/images/ISTJ-theInspector-ThomasFeng.png|ISTJ-theInspector-ThomasFeng]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ISTJ-theInspector-ThomasFeng.png)

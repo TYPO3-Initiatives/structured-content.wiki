@@ -12,3 +12,7 @@
 * [INFP-theIdealist-Felicitas-Felengy](https://github.com/TYPO3-Initiatives/structured-content/wiki/INFP-theIdealist-Felicitas-Felengy)
 * [INTJ-theMasterminde-Razmus-Ractangle](https://github.com/TYPO3-Initiatives/structured-content/wiki/INTJ-theMasterminde-Razmus-Ractangle)
 * [INTP-theThinker-PeterThomassen](https://github.com/TYPO3-Initiatives/structured-content/wiki/INTP-theThinker-PeterThomassen)
+* [ISFJ-theNurturer-NickPeters](https://github.com/TYPO3-Initiatives/structured-content/wiki/ISFJ-theNurturer-NickPeters)
+* [ISFP-theComposer-LenaHoffman](https://github.com/TYPO3-Initiatives/structured-content/wiki/ISFP-theComposer-LenaHoffman)
+* [ISTJ-theInspector-ThomasFeng](https://github.com/TYPO3-Initiatives/structured-content/wiki/ISTJ-theInspector-ThomasFeng)
+* [ISTP-theCraftman-JanNowak](https://github.com/TYPO3-Initiatives/structured-content/wiki/ISTP-theCraftman-JanNowak)

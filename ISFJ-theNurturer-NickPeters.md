@@ -1,0 +1,2 @@
+[[/images/ISFJ-theNurturer-NickPeters.png|ISFJ-theNurturer-NickPeters]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ISFJ-theNurturer-NickPeters.png)
