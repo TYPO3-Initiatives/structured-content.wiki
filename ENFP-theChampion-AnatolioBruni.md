@@ -1,0 +1,2 @@
+[[/images/ENFP-theChampion-AnatolioBruni.png|ENFP-theChampion-AnatolioBruni]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ENFP-theChampion-AnatolioBruni.png)
