@@ -1,0 +1,2 @@
+[[/images/ESFJ-theProvider-XavierBernhard.png|ESFJ-theProvider-XavierBernhard]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ESFJ-theProvider-XavierBernhard.png)
