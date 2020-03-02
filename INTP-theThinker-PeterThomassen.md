@@ -1,0 +1,2 @@
+[[/images/INTP-theThinker-PeterThomassen.png|INTP-theThinker-PeterThomassen]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/INTP-theThinker-PeterThomassen.png)

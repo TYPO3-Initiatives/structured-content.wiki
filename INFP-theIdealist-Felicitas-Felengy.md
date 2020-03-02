@@ -1,0 +1,2 @@
+[[/images/INFP-theIdealist-Felicitas-Felengy.png|INFP-theIdealist-Felicitas-Felengy]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/INFP-theIdealist-Felicitas-Felengy.png)

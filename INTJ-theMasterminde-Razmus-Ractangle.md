@@ -1,0 +1,2 @@
+[[/images/INTJ-theMasterminde-Razmus-Ractangle.png|INTJ-theMasterminde-Razmus-Ractangle]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/INTJ-theMasterminde-Razmus-Ractangle.png)

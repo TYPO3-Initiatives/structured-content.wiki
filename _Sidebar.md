@@ -8,3 +8,7 @@
 * [ESFP-thePerformer-SuzannJanssen](https://github.com/TYPO3-Initiatives/structured-content/wiki/ESFP-thePerformer-SuzannJanssen)
 * [ESTJ-theSupervisor-LilyShun](https://github.com/TYPO3-Initiatives/structured-content/wiki/ESTJ-theSupervisor-LilyShun)
 * [ESTP-theDoer-Jamie-Johnson](https://github.com/TYPO3-Initiatives/structured-content/wiki/ESTP-theDoer-Jamie-Johnson)
+* [INFJ-theConselor-EzraRyan](https://github.com/TYPO3-Initiatives/structured-content/wiki/INFJ-theConselor-EzraRyan)
+* [INFP-theIdealist-Felicitas-Felengy](https://github.com/TYPO3-Initiatives/structured-content/wiki/INFP-theIdealist-Felicitas-Felengy)
+* [INTJ-theMasterminde-Razmus-Ractangle](https://github.com/TYPO3-Initiatives/structured-content/wiki/INTJ-theMasterminde-Razmus-Ractangle)
+* [INTP-theThinker-PeterThomassen](https://github.com/TYPO3-Initiatives/structured-content/wiki/INTP-theThinker-PeterThomassen)
