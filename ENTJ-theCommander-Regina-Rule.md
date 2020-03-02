@@ -1,0 +1,2 @@
+[[/images/ENTJ-theCommander-Regina-Rule.png|ENTJ-theCommander-Regina-Rule]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ENTJ-theCommander-Regina-Rule.png)
