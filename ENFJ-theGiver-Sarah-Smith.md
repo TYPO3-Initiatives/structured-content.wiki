@@ -1,2 +1,2 @@
 [[/images/ENFJ-theGiver-Sarah-Smith.png|ENFJ-theGiver-Sarah-Smith]]
-[![ENFJ-theGiver-Sarah-Smith](/images/ENFJ-theGiver-Sarah-Smith.png)](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ENFJ-theGiver-Sarah-Smith.png)
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ENFJ-theGiver-Sarah-Smith.png)
