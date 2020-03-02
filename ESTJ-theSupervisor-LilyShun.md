@@ -1,0 +1,2 @@
+[[/images/ESTJ-theSupervisor-LilyShun.png|ESTJ-theSupervisor-LilyShun]]
+[Enlarge image](https://raw.githubusercontent.com/wiki/TYPO3-Initiatives/structured-content/images/ESTJ-theSupervisor-LilyShun.png)

@@ -6,3 +6,4 @@
 * [ENTP-theVisionary-OtavioCastilhoFurtado](https://github.com/TYPO3-Initiatives/structured-content/wiki/ENTP-theVisionary-OtavioCastilhoFurtado)
 * [ESFJ-theProvider-XavierBernhard](https://github.com/TYPO3-Initiatives/structured-content/wiki/ESFJ-theProvider-XavierBernhard)
 * [ESFP-thePerformer-SuzannJanssen](https://github.com/TYPO3-Initiatives/structured-content/wiki/ESFP-thePerformer-SuzannJanssen)
+* [ESTJ-theSupervisor-LilyShun](https://github.com/TYPO3-Initiatives/structured-content/wiki/ESTJ-theSupervisor-LilyShun)
